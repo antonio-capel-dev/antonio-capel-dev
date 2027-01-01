@@ -1,6 +1,6 @@
 # Antonio Capel Ramírez
 
-**Desarrollador de software junior | Python · Datos · IA aplicada**
+**Desarrollador Python junior | Datos, automatización e IA aplicada**
 
 Málaga · Inglés C1 · Francés B2 · Español nativo
 
@@ -18,7 +18,7 @@ Busco un puesto junior de Python, ingeniería de datos, IA aplicada o automatiza
 
 ### [JobScore Dashboard](https://github.com/antonio-capel-dev/JobScore-Dashboard) · [Demo](https://job-score-dashboard-5wux.vercel.app)
 
-Proyecto personal desplegado que centraliza ofertas de empleo de cuatro fuentes. El pipeline recoge, normaliza y deduplica ofertas; la API las almacena en PostgreSQL y evalúa su compatibilidad mediante un LLM. El dashboard permite consultar los resultados. El repositorio incluye pruebas automatizadas y un historial de cambios, correcciones y revisiones.
+Proyecto personal desplegado que centraliza ofertas de empleo de distintas fuentes. El pipeline recoge, normaliza y deduplica ofertas; la API las almacena en PostgreSQL y evalúa su compatibilidad mediante un LLM. El dashboard permite consultar los resultados. El repositorio incluye pruebas automatizadas y un historial de cambios, correcciones y revisiones.
 
 **Python · pandas · PostgreSQL · Express · TypeScript · React · Vitest**
 
@@ -38,7 +38,7 @@ Pipeline de extracción, transformación y carga de ofertas mediante la API de A
 
 Proyecto final de DAW aplicado a un caso real de logística: gestión de portes, conductores, presupuestos y estadísticas, con automatización de informes y consultas SQL.
 
-**React · PHP · MySQL · Python · SQL**
+**JavaScript · PHP · MySQL · Python · SQL**
 
 ### [Reservia](https://github.com/antonio-capel-dev/bda-reto-reservia)
 
@@ -49,12 +49,12 @@ Reto académico de ingeniería de datos, a partir de la plantilla del curso. Mis
 ## Otros proyectos y prácticas
 
 - [Cestia](https://github.com/antonio-capel-dev/bda-reto-cestia): reto académico de observabilidad. Adaptadores, eventos, métricas, alertas y evidencias con Umami y Axiom.
-- [MUMA Bat Company](https://github.com/antonio-capel-dev/muma-bat-company): proyecto web de mis prácticas de DAW en 2026. Participé en el desarrollo de la plataforma y coordiné a cuatro compañeros en las tareas de la web y del panel privado.
+- MUMA Bat Company: Coordiné a cuatro compañeros en mis prácticas de DAW.
 
 ## Tecnologías
 
 - **Datos e IA:** Python, SQL, pandas, PostgreSQL, MySQL, scikit-learn, ETL, LLMs.
-- **Desarrollo:** APIs REST, Node.js, Express, React, TypeScript, Astro, PHP, Supabase.
+- **Desarrollo:** APIs REST, Node.js, Express, React, TypeScript, PHP, Supabase.
 - **Herramientas:** Git, GitHub, pruebas automatizadas, Vercel, Render.
 
 ## Formación y experiencia
@@ -62,7 +62,6 @@ Reto académico de ingeniería de datos, a partir de la plantilla del curso. Mis
 - Especialización en Inteligencia Artificial y Big Data, Digitech Málaga (2026–2027, en curso).
 - CFGS Desarrollo de Aplicaciones Web, Digitech (2024–2026).
 - Full Stack Open, Universidad de Helsinki (2026).
-- Prácticas Full Stack, MUMA Bat Company (2026).
 - Fundador y director, Movilecom (2018–2022).
 
 En mis proyectos utilizo herramientas de IA como apoyo al desarrollo y a la revisión de código. Distingo los proyectos propios de las prácticas académicas y documento las decisiones y pruebas en los repositorios.
