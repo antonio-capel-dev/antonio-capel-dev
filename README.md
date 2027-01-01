@@ -5,7 +5,7 @@
 📍 Málaga (presencial, híbrido o remoto) · 🇬🇧 Inglés C1 · 🇫🇷 Francés B2 · 🇪🇸 Español nativo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Capel-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-capel-dev/)
-[![Email](https://img.shields.io/badge/Email-antoniomiguelcapelramirez@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antoniomiguelcapelramirez@gmail.com)
+[![Email](https://img.shields.io/badge/Email-antonio.capel.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antonio.capel.dev@gmail.com)
 [![JobScore](https://img.shields.io/badge/Demo-JobScore_Dashboard-10B981?style=for-the-badge)](https://job-score-dashboard-5wux.vercel.app)
 
 ---
@@ -24,15 +24,21 @@ Pipeline ETL que extrae ofertas tech (API de Adzuna y Tecnoempleo), las normaliz
 
 `Python` `pandas` `PostgreSQL` `Supabase` `Node.js` `Express` `TypeScript` `React` `Vitest`
 
-### Asistente RAG para documentación técnica · *en desarrollo*
+### [Riesgo de impago en préstamos](https://github.com/antonio-capel-dev/loan-default-risk)
 
-Ingesta y chunking de documentación, embeddings, base de datos vectorial y recuperación semántica con citación de fuentes, servido con una API en FastAPI.
+Clasificación con datos desbalanceados (9,7 % de impagos): limpieza, variables nuevas y pipeline de scikit-learn sin fuga de información. En test, la regresión logística balanceada detecta 33 de 51 impagos (recall 0,65) con una precisión de 0,37.
+
+`Python` `pandas` `scikit-learn` `seaborn`
+
+### Asistente RAG para documentación técnica · *en diseño, aún sin código publicado*
+
+Objetivo: ingesta y chunking de documentación, embeddings, base de datos vectorial y recuperación semántica con citación de fuentes, servido con una API en FastAPI.
 
 `Python` `FastAPI` `embeddings` `vector DB` `LLM APIs`
 
 ### [MUMA Bat Company](https://github.com/antonio-capel-dev/muma-bat-company) · [web](http://www.mumabatcompany.com/)
 
-Plataforma web corporativa de la idea a producción durante mis prácticas en el Polo Digital de Málaga: modelo de datos y backend en Supabase/PostgreSQL, APIs, autenticación, panel de administración y frontend.
+Plataforma web corporativa desarrollada en equipo durante mis prácticas en el Polo Digital de Málaga: modelo de datos y backend en Supabase/PostgreSQL, APIs, autenticación, panel de administración y frontend.
 
 `React` `TypeScript` `Astro` `Supabase`
 
@@ -44,10 +50,11 @@ Proyecto final de DAW sobre un caso real de logística: portes, presupuestos y r
 
 ## Stack
 
-- **Datos e IA:** Python, SQL, pandas, PostgreSQL (Supabase), MySQL, scikit-learn, LLMs, RAG, embeddings
-- **Backend y APIs:** FastAPI, Node.js, Express, APIs REST, Supabase Auth
+- **Datos e IA:** Python, SQL, pandas, PostgreSQL (Supabase), MySQL, scikit-learn, integración de LLM por API
+- **Backend y APIs:** Node.js, Express, APIs REST, Supabase Auth
 - **Frontend:** React, TypeScript, Astro, Tailwind CSS
 - **Herramientas:** Git, GitHub, Docker, Vitest, Vercel, Render
+- **Aprendiendo ahora:** RAG, embeddings, bases de datos vectoriales, FastAPI
 
 ## Experiencia
 
