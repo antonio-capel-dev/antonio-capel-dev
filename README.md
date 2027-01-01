@@ -18,7 +18,7 @@ Busco un puesto junior de Python, ingeniería de datos, IA aplicada o automatiza
 
 ### [JobScore Dashboard](https://github.com/antonio-capel-dev/JobScore-Dashboard) · [Demo](https://job-score-dashboard-5wux.vercel.app)
 
-Proyecto personal desplegado que centraliza ofertas de empleo de distintas fuentes. El pipeline recoge, normaliza y deduplica ofertas; la API las almacena en PostgreSQL y evalúa su compatibilidad mediante un LLM. El dashboard permite consultar los resultados. El repositorio incluye pruebas automatizadas y un historial de cambios, correcciones y revisiones.
+Proyecto personal desplegado que centraliza ofertas de empleo de cuatro fuentes. El pipeline recoge, normaliza y deduplica ofertas; la API las almacena en PostgreSQL y evalúa su compatibilidad mediante un LLM. El dashboard permite consultar los resultados. El repositorio incluye pruebas automatizadas y un historial de cambios, correcciones y revisiones.
 
 **Python · pandas · PostgreSQL · Express · TypeScript · React · Vitest**
 
