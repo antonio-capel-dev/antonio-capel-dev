@@ -1,63 +1,68 @@
 # Antonio Capel Ramírez
 
-**Junior AI & Data Engineer** · Python · SQL · Data Pipelines · Full Stack
+**Desarrollador de software junior | Python · Datos · IA aplicada**
 
-📍 Málaga (presencial, híbrido o remoto) · 🇬🇧 Inglés C1 · 🇫🇷 Francés B2 · 🇪🇸 Español nativo
+Málaga · Inglés C1 · Francés B2 · Español nativo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Capel-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-capel-dev/)
-[![Email](https://img.shields.io/badge/Email-antoniomiguelcapelramirez@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:antoniomiguelcapelramirez@gmail.com)
-[![JobScore](https://img.shields.io/badge/Demo-JobScore_Dashboard-10B981?style=for-the-badge)](https://job-score-dashboard-5wux.vercel.app)
-
----
+[LinkedIn](https://www.linkedin.com/in/antonio-capel-dev/) · [Correo profesional](mailto:antonio.capel.dev@gmail.com) · [Demo de JobScore](https://job-score-dashboard-5wux.vercel.app)
 
 ## Sobre mí
 
-Técnico Superior en Desarrollo de Aplicaciones Web y estudiante del Curso de Especialización en Inteligencia Artificial y Big Data (Digitech, Málaga). Construyo pipelines de datos en Python sobre PostgreSQL, los expongo con APIs REST e integro modelos de lenguaje en aplicaciones desplegadas.
+Soy Técnico Superior en Desarrollo de Aplicaciones Web y estudio la especialización en Inteligencia Artificial y Big Data en Digitech Málaga. Desarrollo aplicaciones y procesos de datos con Python, SQL, APIs REST e integración de modelos de lenguaje.
 
-Antes de programar fundé y dirigí Movilecom (telecomunicaciones y seguridad) y coordiné equipos comerciales en Vodafone. De ahí viene mi forma de trabajar: traducir necesidades de negocio en requisitos técnicos y resolver incidencias con el cliente delante.
+Antes de dedicarme al desarrollo de software fundé y dirigí Movilecom, una empresa de telecomunicaciones y seguridad. Esa experiencia me enseñó a entender las necesidades del cliente, organizar el trabajo y resolver incidencias.
 
-## Proyectos
+Busco un puesto junior de Python, ingeniería de datos, IA aplicada o automatización en Málaga.
 
-### [JobScore Dashboard](https://github.com/antonio-capel-dev/JobScore-Dashboard) · [demo pública](https://job-score-dashboard-5wux.vercel.app)
+## Proyectos destacados
 
-Pipeline ETL que extrae ofertas tech (API de Adzuna y Tecnoempleo), las normaliza con pandas, las carga sin duplicados en PostgreSQL/Supabase y las puntúa de 0 a 100 con un LLM. Ejecución diaria con node-cron, alertas por Telegram y dashboard público de solo lectura en React + TypeScript; la edición queda reservada al propietario.
+### [JobScore Dashboard](https://github.com/antonio-capel-dev/JobScore-Dashboard) · [Demo](https://job-score-dashboard-5wux.vercel.app)
 
-`Python` `pandas` `PostgreSQL` `Supabase` `Node.js` `Express` `TypeScript` `React` `Vitest`
+Proyecto personal desplegado que centraliza ofertas de empleo de cuatro fuentes. El pipeline recoge, normaliza y deduplica ofertas; la API las almacena en PostgreSQL y evalúa su compatibilidad mediante un LLM. El dashboard permite consultar los resultados. El repositorio incluye pruebas automatizadas y un historial de cambios, correcciones y revisiones.
 
-### Asistente RAG para documentación técnica · *en desarrollo*
+**Python · pandas · PostgreSQL · Express · TypeScript · React · Vitest**
 
-Ingesta y chunking de documentación, embeddings, base de datos vectorial y recuperación semántica con citación de fuentes, servido con una API en FastAPI.
+### [Loan Default Risk](https://github.com/antonio-capel-dev/loan-default-risk)
 
-`Python` `FastAPI` `embeddings` `vector DB` `LLM APIs`
+Práctica de machine learning sobre riesgo de impago. El notebook documenta la exploración y limpieza del conjunto de datos, la preparación de variables, el tratamiento del desbalanceo y la evaluación con especial atención a evitar fugas de datos.
 
-### [MUMA Bat Company](https://github.com/antonio-capel-dev/muma-bat-company) · [web](http://www.mumabatcompany.com/)
+**Python · pandas · scikit-learn · Jupyter**
 
-Plataforma web corporativa de la idea a producción durante mis prácticas en el Polo Digital de Málaga: modelo de datos y backend en Supabase/PostgreSQL, APIs, autenticación, panel de administración y frontend.
+### [ETL Empleo IA Spain](https://github.com/antonio-capel-dev/ETL-Empleo-IA-Spain)
 
-`React` `TypeScript` `Astro` `Supabase`
+Pipeline de extracción, transformación y carga de ofertas mediante la API de Adzuna. Se organiza en módulos de extracción, transformación y carga, con normalización de fechas y detección de tecnología, modalidad e idioma. Genera ficheros CSV para su análisis posterior.
 
-### [Villalobos Logística 2.0](https://github.com/antonio-capel-dev/villalobos-logistica-2-0) · [app](https://app.villaloboslogistica.com)
+**Python · pandas · APIs REST · CSV · SQL**
 
-Proyecto final de DAW sobre un caso real de logística: portes, presupuestos y roles de usuario, con dashboard de KPIs y análisis de rentabilidad con SQL.
+### [Villalobos Logística 2.0](https://github.com/antonio-capel-dev/villalobos-logistica-2-0)
 
-`SQL` `MySQL` `Python` `JavaScript` `PHP`
+Proyecto final de DAW aplicado a un caso real de logística: gestión de portes, conductores, presupuestos y estadísticas, con automatización de informes y consultas SQL.
 
-## Stack
+**React · PHP · MySQL · Python · SQL**
 
-- **Datos e IA:** Python, SQL, pandas, PostgreSQL (Supabase), MySQL, scikit-learn, LLMs, RAG, embeddings
-- **Backend y APIs:** FastAPI, Node.js, Express, APIs REST, Supabase Auth
-- **Frontend:** React, TypeScript, Astro, Tailwind CSS
-- **Herramientas:** Git, GitHub, Docker, Vitest, Vercel, Render
+### [Reservia](https://github.com/antonio-capel-dev/bda-reto-reservia)
 
-## Experiencia
+Reto académico de ingeniería de datos, a partir de la plantilla del curso. Mis entregas abarcan exploración e ingesta de datos a Parquet, limpieza, cálculo de bajas y controles de calidad del pipeline.
 
-- **Desarrollador Full Stack (prácticas)** — MUMA Bat Company, Polo Digital (Málaga) · mar.–ago. 2026
-- **Fundador y director** — Movilecom, telecomunicaciones y seguridad · 2018–2022
-- **Coordinador de equipos comerciales** — Vodafone · 2015–2018
+**Python · PostgreSQL · Parquet · ETL**
 
-## Formación
+## Otros proyectos y prácticas
 
-- Curso de Especialización en Inteligencia Artificial y Big Data — Digitech FP Málaga · 2026–2027 (en curso)
-- Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — Digitech FP Málaga · 2024–2026
-- Full Stack Open — Universidad de Helsinki · 2026
-- Diploma en Ciberseguridad — Next Generation EU · 2025
+- [Cestia](https://github.com/antonio-capel-dev/bda-reto-cestia): reto académico de observabilidad. Adaptadores, eventos, métricas, alertas y evidencias con Umami y Axiom.
+- [MUMA Bat Company](https://github.com/antonio-capel-dev/muma-bat-company): proyecto web de mis prácticas de DAW en 2026. Participé en el desarrollo de la plataforma y coordiné a cuatro compañeros en las tareas de la web y del panel privado.
+
+## Tecnologías
+
+- **Datos e IA:** Python, SQL, pandas, PostgreSQL, MySQL, scikit-learn, ETL, LLMs.
+- **Desarrollo:** APIs REST, Node.js, Express, React, TypeScript, Astro, PHP, Supabase.
+- **Herramientas:** Git, GitHub, pruebas automatizadas, Vercel, Render.
+
+## Formación y experiencia
+
+- Especialización en Inteligencia Artificial y Big Data, Digitech Málaga (2026–2027, en curso).
+- CFGS Desarrollo de Aplicaciones Web, Digitech (2024–2026).
+- Full Stack Open, Universidad de Helsinki (2026).
+- Prácticas Full Stack, MUMA Bat Company (2026).
+- Fundador y director, Movilecom (2018–2022).
+
+En mis proyectos utilizo herramientas de IA como apoyo al desarrollo y a la revisión de código. Distingo los proyectos propios de las prácticas académicas y documento las decisiones y pruebas en los repositorios.
