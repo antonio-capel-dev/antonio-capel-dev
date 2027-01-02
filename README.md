@@ -12,7 +12,7 @@ Soy Técnico Superior en Desarrollo de Aplicaciones Web y estudio la especializa
 
 Antes de dedicarme al desarrollo de software fundé y dirigí Movilecom, una empresa de telecomunicaciones y seguridad. Esa experiencia me enseñó a entender las necesidades del cliente, organizar el trabajo y resolver incidencias.
 
-Busco un puesto junior de Python, ingeniería de datos, IA aplicada o automatización en Málaga.
+Busco un puesto junior de Python, ingeniería de datos, IA aplicada o automatización en Málaga o en remoto.
 
 ## Proyectos destacados
 
@@ -32,7 +32,7 @@ Práctica de machine learning sobre riesgo de impago. El notebook documenta la e
 
 Pipeline de extracción, transformación y carga de ofertas mediante la API de Adzuna. Se organiza en módulos de extracción, transformación y carga, con normalización de fechas y detección de tecnología, modalidad e idioma. Genera ficheros CSV para su análisis posterior.
 
-**Python · pandas · APIs REST · CSV · SQL**
+**Python · pandas · APIs REST · CSV**
 
 ### [Villalobos Logística 2.0](https://github.com/antonio-capel-dev/villalobos-logistica-2-0)
 
